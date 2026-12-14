@@ -1,17 +1,17 @@
 {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "model": "gemini-3.8-flash",
-  "totalItems": 114,
+  "totalItems": 118,
   "sources": [
     {
       "name": "Мілітарний",
       "mode": "scrape",
-      "count": 17
+      "count": 21
     },
     {
       "name": "DOU",
       "mode": "rss",
-      "count": 1
+      "count": 0
     },
     {
       "name": "Mezha.ua",
@@ -21,17 +21,17 @@
     {
       "name": "Oboronka.Mezha",
       "mode": "rss",
-      "count": 4
+      "count": 3
     },
     {
       "name": "Бабель",
       "mode": "rss",
-      "count": 16
+      "count": 15
     },
     {
       "name": "The Defender",
       "mode": "scrape",
-      "count": 2
+      "count": 4
     },
     {
       "name": "Village",
@@ -51,7 +51,7 @@
     {
       "name": "Українська правда",
       "mode": "rss",
-      "count": 19
+      "count": 20
     }
   ]
 }
