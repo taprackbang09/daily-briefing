@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "model": "gemini-3.8-flash",
-  "totalItems": 151,
+  "totalItems": 146,
   "sources": [
     {
       "name": "Мілітарний",
       "mode": "rss",
-      "count": 20
+      "count": 14
     },
     {
       "name": "DOU",
@@ -21,12 +21,12 @@
     {
       "name": "Oboronka.Mezha",
       "mode": "rss",
-      "count": 10
+      "count": 9
     },
     {
       "name": "Бабель",
       "mode": "rss",
-      "count": 18
+      "count": 20
     },
     {
       "name": "The Defender",
@@ -36,12 +36,12 @@
     {
       "name": "Village",
       "mode": "rss",
-      "count": 16
+      "count": 17
     },
     {
       "name": "The War Zone",
       "mode": "rss",
-      "count": 3
+      "count": 2
     },
     {
       "name": "NV.ua",
